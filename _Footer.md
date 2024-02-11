@@ -1,0 +1,1 @@
+Pitop using [Codacy](https://www.codacy.com/) to track code quality, more information on pitop@Codacy can be found [here](https://app.codacy.com/gh/ymode/pitop/dashboard)
