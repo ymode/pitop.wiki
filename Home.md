@@ -1,1 +1,1 @@
-Welcome to the pitop wiki!
+Welcome to the pitop wiki, version history can be found on the sidebar.
